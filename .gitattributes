@@ -1,0 +1,14 @@
+* text=auto
+
+# Force LF for source code
+*.c   text eol=lf
+*.cpp text eol=lf
+*.h   text eol=lf
+*.ino text eol=lf
+*.py  text eol=lf
+*.js  text eol=lf
+*.ts  text eol=lf
+
+# Keep CRLF for Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
